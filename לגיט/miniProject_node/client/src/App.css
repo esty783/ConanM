@@ -1,0 +1,61 @@
+body{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+ }
+
+ .container{
+  display: grid;
+  grid-template-areas: 
+  "nav"
+  "main";
+  grid-template-rows: 100px 1fr;
+  min-height: 100vh;
+ }
+ nav{
+  grid-area: nav;
+  display: flex;
+  justify-content: center;
+  gap:10px;
+  align-items: center;
+  background-color: rgba(26,28,28,0.5);
+  color: white;
+  padding: 10px;
+ }
+
+ nav a{
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+ }
+
+ nav a.active, nav a:hover
+ {
+  background-color: black;
+  border-radius: 10px;
+ }
+
+ main
+ {
+  grid-area: main;
+  padding: 30px;
+ 
+ }
+
+ .dark{
+  background-color: lightgray;
+ }
+
+ @media  screen and (min-width:700px) {
+  .container{
+    grid-template-areas: "nav main";
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: 1fr;
+  }
+
+  nav{
+    flex-direction: column;
+    justify-content: start;
+    align-items: stretch 
+  };
+ }

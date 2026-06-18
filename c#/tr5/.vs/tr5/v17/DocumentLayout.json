@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "M:\\c#\\tr5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6AC015-E2E9-4BC7-A43A-9CAE50BF8A47}|tr5\\tr5.csproj|m:\\c#\\tr5\\tr5\\azlala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6AC015-E2E9-4BC7-A43A-9CAE50BF8A47}|tr5\\tr5.csproj|solutionrelative:tr5\\azlala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6AC015-E2E9-4BC7-A43A-9CAE50BF8A47}|tr5\\tr5.csproj|m:\\c#\\tr5\\tr5\\teoura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6AC015-E2E9-4BC7-A43A-9CAE50BF8A47}|tr5\\tr5.csproj|solutionrelative:tr5\\teoura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6AC015-E2E9-4BC7-A43A-9CAE50BF8A47}|tr5\\tr5.csproj|m:\\c#\\tr5\\tr5\\chaysan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6AC015-E2E9-4BC7-A43A-9CAE50BF8A47}|tr5\\tr5.csproj|solutionrelative:tr5\\chaysan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6AC015-E2E9-4BC7-A43A-9CAE50BF8A47}|tr5\\tr5.csproj|m:\\c#\\tr5\\tr5\\observable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6AC015-E2E9-4BC7-A43A-9CAE50BF8A47}|tr5\\tr5.csproj|solutionrelative:tr5\\observable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6AC015-E2E9-4BC7-A43A-9CAE50BF8A47}|tr5\\tr5.csproj|m:\\c#\\tr5\\tr5\\ichysan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6AC015-E2E9-4BC7-A43A-9CAE50BF8A47}|tr5\\tr5.csproj|solutionrelative:tr5\\ichysan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6AC015-E2E9-4BC7-A43A-9CAE50BF8A47}|tr5\\tr5.csproj|m:\\c#\\tr5\\tr5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6AC015-E2E9-4BC7-A43A-9CAE50BF8A47}|tr5\\tr5.csproj|solutionrelative:tr5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Observable.cs",
+              "DocumentMoniker": "M:\\c#\\tr5\\tr5\\Observable.cs",
+              "RelativeDocumentMoniker": "tr5\\Observable.cs",
+              "ToolTip": "M:\\c#\\tr5\\tr5\\Observable.cs",
+              "RelativeToolTip": "tr5\\Observable.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T12:48:08.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Teoura.cs",
+              "DocumentMoniker": "M:\\c#\\tr5\\tr5\\Teoura.cs",
+              "RelativeDocumentMoniker": "tr5\\Teoura.cs",
+              "ToolTip": "M:\\c#\\tr5\\tr5\\Teoura.cs",
+              "RelativeToolTip": "tr5\\Teoura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T12:44:49.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Chaysan.cs",
+              "DocumentMoniker": "M:\\c#\\tr5\\tr5\\Chaysan.cs",
+              "RelativeDocumentMoniker": "tr5\\Chaysan.cs",
+              "ToolTip": "M:\\c#\\tr5\\tr5\\Chaysan.cs",
+              "RelativeToolTip": "tr5\\Chaysan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T12:44:33.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Azlala.cs",
+              "DocumentMoniker": "M:\\c#\\tr5\\tr5\\Azlala.cs",
+              "RelativeDocumentMoniker": "tr5\\Azlala.cs",
+              "ToolTip": "M:\\c#\\tr5\\tr5\\Azlala.cs",
+              "RelativeToolTip": "tr5\\Azlala.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T12:43:09.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Ichysan.cs",
+              "DocumentMoniker": "M:\\c#\\tr5\\tr5\\Ichysan.cs",
+              "RelativeDocumentMoniker": "tr5\\Ichysan.cs",
+              "ToolTip": "M:\\c#\\tr5\\tr5\\Ichysan.cs",
+              "RelativeToolTip": "tr5\\Ichysan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T12:41:51.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "M:\\c#\\tr5\\tr5\\Program.cs",
+              "RelativeDocumentMoniker": "tr5\\Program.cs",
+              "ToolTip": "M:\\c#\\tr5\\tr5\\Program.cs",
+              "RelativeToolTip": "tr5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T12:30:27.446Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

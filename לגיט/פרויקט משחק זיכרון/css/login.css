@@ -1,0 +1,29 @@
+input {
+    display: flex;
+    width: 30vw;
+    height: 7vh;
+    text-align: center;
+    margin: 30px;
+    /* align-items: center; */
+    justify-content: center;
+  }
+  
+  body {
+  background-image: url("../images/43D.gif");
+  background-size: cover;
+  }
+  /* button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+  } */
+  .div-form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    flex-direction: column;
+    margin-top:90px ;
+  }
+  

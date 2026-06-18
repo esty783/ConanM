@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "M:\\c#\\tr3\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E641C92-1E92-46A5-A284-32C5B0480889}|ConsoleApp1\\ConsoleApp1.csproj|m:\\c#\\tr3\\consoleapp1\\consoleapp1\\aaa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E641C92-1E92-46A5-A284-32C5B0480889}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\aaa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E641C92-1E92-46A5-A284-32C5B0480889}|ConsoleApp1\\ConsoleApp1.csproj|m:\\c#\\tr3\\consoleapp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E641C92-1E92-46A5-A284-32C5B0480889}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E641C92-1E92-46A5-A284-32C5B0480889}|ConsoleApp1\\ConsoleApp1.csproj|m:\\c#\\tr3\\consoleapp1\\consoleapp1\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E641C92-1E92-46A5-A284-32C5B0480889}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Aaa.cs",
+              "DocumentMoniker": "M:\\c#\\tr3\\ConsoleApp1\\ConsoleApp1\\Aaa.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Aaa.cs",
+              "ToolTip": "M:\\c#\\tr3\\ConsoleApp1\\ConsoleApp1\\Aaa.cs",
+              "RelativeToolTip": "ConsoleApp1\\Aaa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T15:27:00.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Enum.cs",
+              "DocumentMoniker": "M:\\c#\\tr3\\ConsoleApp1\\ConsoleApp1\\Enum.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Enum.cs",
+              "ToolTip": "M:\\c#\\tr3\\ConsoleApp1\\ConsoleApp1\\Enum.cs",
+              "RelativeToolTip": "ConsoleApp1\\Enum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T15:25:08.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "M:\\c#\\tr3\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "M:\\c#\\tr3\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T15:22:28.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

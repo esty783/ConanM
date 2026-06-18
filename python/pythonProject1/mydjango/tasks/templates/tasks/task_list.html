@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>רשימת משימות</h2>
+<table border="1">
+    <thead>
+        <tr>
+            <th>שם המשימה</th>
+            <th>תיאור</th>
+            <th>תאריך יעד</th>
+            <th>סטטוס</th>
+            <th>מבצע</th>
+            <th>פעולות</th>
+        </tr>
+    </thead>
+<tbody>
+    {% for task in tasks %}
+    <tr>
+        <td>{{ task.name }}</td>
+        <td>{{ task.description }}</td>
+        <td>{{ task.due_date }}</td>
+        <td>{{ task.get_status_display }}</td>
+        <td>
+            {% if task.assigned_to %}
+                {{ task.assigned_to.username }}
+            {% else %}
+                -
+            {% endif %}
+        </td>
+        <td>
+            {% if profile.role == 'employee' and task.assigned_to is None and task.team == profile.team %}
+                <a href="{% url 'assign_task' task.id %}">שייך לעצמי</a>
+            {% endif %}
+            {% if profile.role == 'manager' and task.assigned_to is None %}
+                <a href="{% url 'delete_task' task.id %}">מחק</a>
+            {% endif %}
+        </td>
+    </tr>
+    {% endfor %}
+</tbody>
+</table>
+{% endblock %}

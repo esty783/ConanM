@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "M:\\Api\\project\\projact\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|m:\\api\\project\\projact\\projact\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|solutionrelative:projact\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|m:\\api\\project\\projact\\projact\\dal\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|solutionrelative:projact\\dal\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|m:\\api\\project\\projact\\projact\\dal\\giftdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|solutionrelative:projact\\dal\\giftdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|m:\\api\\project\\projact\\projact\\models\\dto\\purchasesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|solutionrelative:projact\\models\\dto\\purchasesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|m:\\api\\project\\projact\\projact\\models\\purchases.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|solutionrelative:projact\\models\\purchases.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|m:\\api\\project\\projact\\projact\\models\\dto\\giftdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|solutionrelative:projact\\models\\dto\\giftdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|m:\\api\\project\\projact\\projact\\models\\dto\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|solutionrelative:projact\\models\\dto\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|m:\\api\\project\\projact\\projact\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|solutionrelative:projact\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|m:\\api\\project\\projact\\projact\\models\\dto\\donatordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|solutionrelative:projact\\models\\dto\\donatordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|m:\\api\\project\\projact\\projact\\models\\donators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|solutionrelative:projact\\models\\donators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|m:\\api\\project\\projact\\projact\\models\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|solutionrelative:projact\\models\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|m:\\api\\project\\projact\\projact\\bll\\giftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|solutionrelative:projact\\bll\\giftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|m:\\api\\project\\projact\\projact\\bll\\igiftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|solutionrelative:projact\\bll\\igiftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|m:\\api\\project\\projact\\projact\\dal\\igiftdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE40D953-6035-471A-9E33-87D4FE591D41}|projact\\projact.csproj|solutionrelative:projact\\dal\\igiftdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DbContext.cs",
+              "DocumentMoniker": "M:\\Api\\project\\projact\\projact\\DAL\\DbContext.cs",
+              "RelativeDocumentMoniker": "projact\\DAL\\DbContext.cs",
+              "ToolTip": "M:\\Api\\project\\projact\\projact\\DAL\\DbContext.cs",
+              "RelativeToolTip": "projact\\DAL\\DbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T11:01:14.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PurchasesDto.cs",
+              "DocumentMoniker": "M:\\Api\\project\\projact\\projact\\models\\DTO\\PurchasesDto.cs",
+              "RelativeDocumentMoniker": "projact\\models\\DTO\\PurchasesDto.cs",
+              "ToolTip": "M:\\Api\\project\\projact\\projact\\models\\DTO\\PurchasesDto.cs",
+              "RelativeToolTip": "projact\\models\\DTO\\PurchasesDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:33:57.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerDto.cs",
+              "DocumentMoniker": "M:\\Api\\project\\projact\\projact\\models\\DTO\\CustomerDto.cs",
+              "RelativeDocumentMoniker": "projact\\models\\DTO\\CustomerDto.cs",
+              "ToolTip": "M:\\Api\\project\\projact\\projact\\models\\DTO\\CustomerDto.cs",
+              "RelativeToolTip": "projact\\models\\DTO\\CustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:18:57.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "M:\\Api\\project\\projact\\projact\\models\\Customer.cs",
+              "RelativeDocumentMoniker": "projact\\models\\Customer.cs",
+              "ToolTip": "M:\\Api\\project\\projact\\projact\\models\\Customer.cs",
+              "RelativeToolTip": "projact\\models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:14:43.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GiftDal.cs",
+              "DocumentMoniker": "M:\\Api\\project\\projact\\projact\\DAL\\GiftDal.cs",
+              "RelativeDocumentMoniker": "projact\\DAL\\GiftDal.cs",
+              "ToolTip": "M:\\Api\\project\\projact\\projact\\DAL\\GiftDal.cs",
+              "RelativeToolTip": "projact\\DAL\\GiftDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:50:24.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DonatorDto.cs",
+              "DocumentMoniker": "M:\\Api\\project\\projact\\projact\\models\\DTO\\DonatorDto.cs",
+              "RelativeDocumentMoniker": "projact\\models\\DTO\\DonatorDto.cs",
+              "ToolTip": "M:\\Api\\project\\projact\\projact\\models\\DTO\\DonatorDto.cs",
+              "RelativeToolTip": "projact\\models\\DTO\\DonatorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:42:11.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Purchases.cs",
+              "DocumentMoniker": "M:\\Api\\project\\projact\\projact\\models\\Purchases.cs",
+              "RelativeDocumentMoniker": "projact\\models\\Purchases.cs",
+              "ToolTip": "M:\\Api\\project\\projact\\projact\\models\\Purchases.cs",
+              "RelativeToolTip": "projact\\models\\Purchases.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:37:54.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Donators.cs",
+              "DocumentMoniker": "M:\\Api\\project\\projact\\projact\\models\\Donators.cs",
+              "RelativeDocumentMoniker": "projact\\models\\Donators.cs",
+              "ToolTip": "M:\\Api\\project\\projact\\projact\\models\\Donators.cs",
+              "RelativeToolTip": "projact\\models\\Donators.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:35:26.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "M:\\Api\\project\\projact\\projact\\Program.cs",
+              "RelativeDocumentMoniker": "projact\\Program.cs",
+              "ToolTip": "M:\\Api\\project\\projact\\projact\\Program.cs",
+              "RelativeToolTip": "projact\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:23:41.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GiftService.cs",
+              "DocumentMoniker": "M:\\Api\\project\\projact\\projact\\BLL\\GiftService.cs",
+              "RelativeDocumentMoniker": "projact\\BLL\\GiftService.cs",
+              "ToolTip": "M:\\Api\\project\\projact\\projact\\BLL\\GiftService.cs",
+              "RelativeToolTip": "projact\\BLL\\GiftService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T10:46:11.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IGiftService.cs",
+              "DocumentMoniker": "M:\\Api\\project\\projact\\projact\\BLL\\IGiftService.cs",
+              "RelativeDocumentMoniker": "projact\\BLL\\IGiftService.cs",
+              "ToolTip": "M:\\Api\\project\\projact\\projact\\BLL\\IGiftService.cs",
+              "RelativeToolTip": "projact\\BLL\\IGiftService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T10:45:53.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IGiftDal.cs",
+              "DocumentMoniker": "M:\\Api\\project\\projact\\projact\\DAL\\IGiftDal.cs",
+              "RelativeDocumentMoniker": "projact\\DAL\\IGiftDal.cs",
+              "ToolTip": "M:\\Api\\project\\projact\\projact\\DAL\\IGiftDal.cs",
+              "RelativeToolTip": "projact\\DAL\\IGiftDal.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:52:33.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GiftDto.cs",
+              "DocumentMoniker": "M:\\Api\\project\\projact\\projact\\models\\DTO\\GiftDto.cs",
+              "RelativeDocumentMoniker": "projact\\models\\DTO\\GiftDto.cs",
+              "ToolTip": "M:\\Api\\project\\projact\\projact\\models\\DTO\\GiftDto.cs",
+              "RelativeToolTip": "projact\\models\\DTO\\GiftDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:31:44.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Gift.cs",
+              "DocumentMoniker": "M:\\Api\\project\\projact\\projact\\models\\Gift.cs",
+              "RelativeDocumentMoniker": "projact\\models\\Gift.cs",
+              "ToolTip": "M:\\Api\\project\\projact\\projact\\models\\Gift.cs",
+              "RelativeToolTip": "projact\\models\\Gift.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:31:11.893Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

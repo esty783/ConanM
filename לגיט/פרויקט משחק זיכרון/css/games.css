@@ -1,0 +1,28 @@
+#yeled{
+display: flex;
+border: solid;
+border-radius: 20px;
+border-width: 10px;
+border-color: red ;
+background-color: cadetblue;
+height: 30vh;
+width: 25vw;
+/* text-align:center; */
+font-size: larger;
+margin-top: 60px;
+justify-content: center;
+align-items: center;
+}
+.aba{
+ display: flex;
+flex-direction: row;
+gap: 25px;
+ margin:200px;
+}
+body{
+background-image:url("../images/back-games.webp");
+}
+a{
+    text-decoration: none;
+    color: white;
+}

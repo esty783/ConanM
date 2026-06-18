@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "M:\\Api\\tr2\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr2\\webapplication1\\webapplication1\\controllers\\coffeehome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\coffeehome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr2\\webapplication1\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr2\\webapplication1\\webapplication1\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr2\\webapplication1\\webapplication1\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr2\\webapplication1\\webapplication1\\loggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\loggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr2\\webapplication1\\webapplication1\\coffeeservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\coffeeservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr2\\webapplication1\\webapplication1\\icoffeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\icoffeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr2\\webapplication1\\webapplication1\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr2\\webapplication1\\webapplication1\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr2\\webapplication1\\webapplication1\\iloggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\iloggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr2\\webapplication1\\webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A8F4C5B6-4D87-4287-A37D-7A81563ED2DE}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICoffeeService.cs",
+              "DocumentMoniker": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\ICoffeeService.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\ICoffeeService.cs",
+              "ToolTip": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\ICoffeeService.cs",
+              "RelativeToolTip": "WebApplication1\\ICoffeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T16:02:15.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "order.cs",
+              "DocumentMoniker": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\order.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\order.cs",
+              "ToolTip": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\order.cs",
+              "RelativeToolTip": "WebApplication1\\order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T15:50:58.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "coffeeHome.cs",
+              "DocumentMoniker": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\Controllers\\coffeeHome.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\coffeeHome.cs",
+              "ToolTip": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\Controllers\\coffeeHome.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\coffeeHome.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T15:49:01.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\IOrderService.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\IOrderService.cs",
+              "ToolTip": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\IOrderService.cs",
+              "RelativeToolTip": "WebApplication1\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T15:22:31.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication1\\appsettings.json",
+              "ToolTip": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\appsettings.json",
+              "RelativeToolTip": "WebApplication1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-04T15:22:19.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Program.cs",
+              "ToolTip": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "WebApplication1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T15:19:46.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ILoggerService.cs",
+              "DocumentMoniker": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\ILoggerService.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\ILoggerService.cs",
+              "ToolTip": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\ILoggerService.cs",
+              "RelativeToolTip": "WebApplication1\\ILoggerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T15:19:13.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T15:15:59.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoggerService.cs",
+              "DocumentMoniker": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\LoggerService.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\LoggerService.cs",
+              "ToolTip": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\LoggerService.cs",
+              "RelativeToolTip": "WebApplication1\\LoggerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T14:32:44.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\OrderService.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\OrderService.cs",
+              "ToolTip": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\OrderService.cs",
+              "RelativeToolTip": "WebApplication1\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T14:32:10.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CoffeeService .cs",
+              "DocumentMoniker": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\CoffeeService .cs",
+              "RelativeDocumentMoniker": "WebApplication1\\CoffeeService .cs",
+              "ToolTip": "M:\\Api\\tr2\\WebApplication1\\WebApplication1\\CoffeeService .cs",
+              "RelativeToolTip": "WebApplication1\\CoffeeService .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T14:00:11.378Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

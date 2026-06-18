@@ -1,0 +1,18 @@
+div{
+height: 10vh;
+width: 10vw;
+background-color:rgb(250, 253, 252);
+margin: 20vh;
+text-align: center;
+align-items:center;
+font-size: x-large;
+text-decoration: none;
+margin-top: 500px;
+}
+body
+{
+ display: flex;
+ background-image: url("../images/DALL·E\ 2025-02-06\ 00.39.03\ -\ A\ highly\ enthusiastic\ memory\ card\ game\ in\ progress\,\ with\ colorful\ cards\ spread\ across\ a\ table.\ The\ cards\ are\ flipped\ and\ scattered\ in\ a\ dynamic\,\ excit.webp");
+ background-repeat: no-repeat;
+ background-size: cover;
+}

@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "M:\\Api\\tr3\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEB42E6-3023-41F5-9A0C-99435194FEB2}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr3\\webapplication1\\webapplication1\\bll\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DEB42E6-3023-41F5-9A0C-99435194FEB2}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\bll\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEB42E6-3023-41F5-9A0C-99435194FEB2}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr3\\webapplication1\\webapplication1\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DEB42E6-3023-41F5-9A0C-99435194FEB2}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEB42E6-3023-41F5-9A0C-99435194FEB2}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr3\\webapplication1\\webapplication1\\bll\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DEB42E6-3023-41F5-9A0C-99435194FEB2}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\bll\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEB42E6-3023-41F5-9A0C-99435194FEB2}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr3\\webapplication1\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DEB42E6-3023-41F5-9A0C-99435194FEB2}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEB42E6-3023-41F5-9A0C-99435194FEB2}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr3\\webapplication1\\webapplication1\\dal\\iuserdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DEB42E6-3023-41F5-9A0C-99435194FEB2}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\dal\\iuserdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEB42E6-3023-41F5-9A0C-99435194FEB2}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr3\\webapplication1\\webapplication1\\dal\\userdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DEB42E6-3023-41F5-9A0C-99435194FEB2}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\dal\\userdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEB42E6-3023-41F5-9A0C-99435194FEB2}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr3\\webapplication1\\webapplication1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DEB42E6-3023-41F5-9A0C-99435194FEB2}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEB42E6-3023-41F5-9A0C-99435194FEB2}|WebApplication1\\WebApplication1.csproj|m:\\api\\tr3\\webapplication1\\webapplication1\\models\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DEB42E6-3023-41F5-9A0C-99435194FEB2}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "M:\\Api\\tr3\\WebApplication1\\WebApplication1\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\UserController.cs",
+              "ToolTip": "M:\\Api\\tr3\\WebApplication1\\WebApplication1\\Controllers\\UserController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwDAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T14:59:12.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "M:\\Api\\tr3\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Program.cs",
+              "ToolTip": "M:\\Api\\tr3\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "WebApplication1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T14:46:54.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "M:\\Api\\tr3\\WebApplication1\\WebApplication1\\BLL\\UserService.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\BLL\\UserService.cs",
+              "ToolTip": "M:\\Api\\tr3\\WebApplication1\\WebApplication1\\BLL\\UserService.cs",
+              "RelativeToolTip": "WebApplication1\\BLL\\UserService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T11:53:02.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "M:\\Api\\tr3\\WebApplication1\\WebApplication1\\BLL\\IUserService.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\BLL\\IUserService.cs",
+              "ToolTip": "M:\\Api\\tr3\\WebApplication1\\WebApplication1\\BLL\\IUserService.cs",
+              "RelativeToolTip": "WebApplication1\\BLL\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T11:52:37.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IUserDal.cs",
+              "DocumentMoniker": "M:\\Api\\tr3\\WebApplication1\\WebApplication1\\DAL\\IUserDal.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\DAL\\IUserDal.cs",
+              "ToolTip": "M:\\Api\\tr3\\WebApplication1\\WebApplication1\\DAL\\IUserDal.cs",
+              "RelativeToolTip": "WebApplication1\\DAL\\IUserDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T11:47:04.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "M:\\Api\\tr3\\WebApplication1\\WebApplication1\\Models\\User.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\User.cs",
+              "ToolTip": "M:\\Api\\tr3\\WebApplication1\\WebApplication1\\Models\\User.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T11:46:55.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "M:\\Api\\tr3\\WebApplication1\\WebApplication1\\Models\\DTO\\UserDto.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\DTO\\UserDto.cs",
+              "ToolTip": "M:\\Api\\tr3\\WebApplication1\\WebApplication1\\Models\\DTO\\UserDto.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\DTO\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T11:35:11.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserDal.cs",
+              "DocumentMoniker": "M:\\Api\\tr3\\WebApplication1\\WebApplication1\\DAL\\UserDal.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\DAL\\UserDal.cs",
+              "ToolTip": "M:\\Api\\tr3\\WebApplication1\\WebApplication1\\DAL\\UserDal.cs",
+              "RelativeToolTip": "WebApplication1\\DAL\\UserDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T11:25:03.109Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

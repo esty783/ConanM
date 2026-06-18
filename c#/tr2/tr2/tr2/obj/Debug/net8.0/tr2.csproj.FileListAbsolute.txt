@@ -1,0 +1,14 @@
+M:\c#\tr2\tr2\tr2\bin\Debug\net8.0\tr2.exe
+M:\c#\tr2\tr2\tr2\bin\Debug\net8.0\tr2.deps.json
+M:\c#\tr2\tr2\tr2\bin\Debug\net8.0\tr2.runtimeconfig.json
+M:\c#\tr2\tr2\tr2\bin\Debug\net8.0\tr2.dll
+M:\c#\tr2\tr2\tr2\bin\Debug\net8.0\tr2.pdb
+M:\c#\tr2\tr2\tr2\obj\Debug\net8.0\tr2.GeneratedMSBuildEditorConfig.editorconfig
+M:\c#\tr2\tr2\tr2\obj\Debug\net8.0\tr2.AssemblyInfoInputs.cache
+M:\c#\tr2\tr2\tr2\obj\Debug\net8.0\tr2.AssemblyInfo.cs
+M:\c#\tr2\tr2\tr2\obj\Debug\net8.0\tr2.csproj.CoreCompileInputs.cache
+M:\c#\tr2\tr2\tr2\obj\Debug\net8.0\tr2.dll
+M:\c#\tr2\tr2\tr2\obj\Debug\net8.0\refint\tr2.dll
+M:\c#\tr2\tr2\tr2\obj\Debug\net8.0\tr2.pdb
+M:\c#\tr2\tr2\tr2\obj\Debug\net8.0\tr2.genruntimeconfig.cache
+M:\c#\tr2\tr2\tr2\obj\Debug\net8.0\ref\tr2.dll

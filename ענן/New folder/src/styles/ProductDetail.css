@@ -1,0 +1,146 @@
+.product-detail-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.back-button {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+  margin-bottom: 2rem;
+  display: inline-block;
+}
+
+.back-button:hover {
+  background: #764ba2;
+}
+
+.product-detail {
+  width: 100%;
+}
+
+.product-detail h1 {
+  color: #333;
+  margin: 0 0 2rem 0;
+  font-size: 2rem;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 1rem;
+}
+
+.product-info {
+  margin: 2rem 0;
+}
+
+.info-item {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  gap: 1rem;
+}
+
+.info-item label {
+  font-weight: 600;
+  color: #667eea;
+  min-width: 120px;
+  text-align: right;
+}
+
+.info-item span {
+  color: #333;
+  font-size: 1.05rem;
+  flex: 1;
+}
+
+.info-item .price {
+  color: #e74c3c;
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+
+.product-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  justify-content: center;
+}
+
+.product-actions button {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.product-actions button:hover {
+  background: #764ba2;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.add-to-cart {
+  flex: 1;
+  max-width: 300px;
+}
+
+.share {
+  flex: 1;
+  max-width: 300px;
+}
+
+.loading,
+.error-message {
+  text-align: center;
+  padding: 3rem 2rem;
+  font-size: 1.2rem;
+  color: #667eea;
+}
+
+.error-message {
+  color: #e74c3c;
+  background: #fdeaea;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .product-detail-container {
+    padding: 1rem;
+  }
+  
+  .product-detail h1 {
+    font-size: 1.5rem;
+  }
+  
+  .info-item {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+  
+  .info-item label {
+    min-width: auto;
+  }
+  
+  .product-actions {
+    flex-direction: column;
+  }
+  
+  .product-actions button {
+    max-width: none;
+  }
+}

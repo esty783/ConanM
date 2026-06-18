@@ -1,0 +1,13 @@
+{
+  "name": "mcp-product-filter",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol server that finds products costing more than $100.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "*",
+    "zod": "^3.0.0"
+  }
+}

@@ -1,0 +1,14 @@
+M:\c#\tr6\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.exe
+M:\c#\tr6\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.deps.json
+M:\c#\tr6\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.runtimeconfig.json
+M:\c#\tr6\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.dll
+M:\c#\tr6\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.pdb
+M:\c#\tr6\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+M:\c#\tr6\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+M:\c#\tr6\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+M:\c#\tr6\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+M:\c#\tr6\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.dll
+M:\c#\tr6\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\refint\ConsoleApp1.dll
+M:\c#\tr6\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.pdb
+M:\c#\tr6\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.genruntimeconfig.cache
+M:\c#\tr6\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ref\ConsoleApp1.dll

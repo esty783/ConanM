@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "M:\\c\\lesson1\\Project3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8E3FF626-D548-4316-8531-C5D7EE10838A}|Project3\\Project3.vcxproj|M:\\c\\lesson1\\Project3\\Project3\\polindrom.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E3FF626-D548-4316-8531-C5D7EE10838A}|Project3\\Project3.vcxproj|solutionrelative:Project3\\polindrom.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "polindrom.c",
+              "DocumentMoniker": "M:\\c\\lesson1\\Project3\\Project3\\polindrom.c",
+              "RelativeDocumentMoniker": "Project3\\polindrom.c",
+              "ToolTip": "M:\\c\\lesson1\\Project3\\Project3\\polindrom.c",
+              "RelativeToolTip": "Project3\\polindrom.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-10-22T09:05:28.142Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

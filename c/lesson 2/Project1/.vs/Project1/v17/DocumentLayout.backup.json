@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "M:\\c\\lesson 2\\Project1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D8D2782-47D2-4F97-8D7D-AF3917DAAE77}|Project1\\Project1.vcxproj|M:\\c\\lesson 2\\Project1\\Project1\\tr1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7D8D2782-47D2-4F97-8D7D-AF3917DAAE77}|Project1\\Project1.vcxproj|solutionrelative:Project1\\tr1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "tr1.c",
+              "DocumentMoniker": "M:\\c\\lesson 2\\Project1\\Project1\\tr1.c",
+              "RelativeDocumentMoniker": "Project1\\tr1.c",
+              "ToolTip": "M:\\c\\lesson 2\\Project1\\Project1\\tr1.c*",
+              "RelativeToolTip": "Project1\\tr1.c*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-09-17T08:49:28.332Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "M:\\c#\\tr6\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0EF94675-07BA-4CB7-8862-277861271CBF}|ConsoleApp1\\ConsoleApp1.csproj|m:\\c#\\tr6\\consoleapp1\\consoleapp1\\sucka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EF94675-07BA-4CB7-8862-277861271CBF}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\sucka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EF94675-07BA-4CB7-8862-277861271CBF}|ConsoleApp1\\ConsoleApp1.csproj|m:\\c#\\tr6\\consoleapp1\\consoleapp1\\isucka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EF94675-07BA-4CB7-8862-277861271CBF}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\isucka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EF94675-07BA-4CB7-8862-277861271CBF}|ConsoleApp1\\ConsoleApp1.csproj|m:\\c#\\tr6\\consoleapp1\\consoleapp1\\ooshpizin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EF94675-07BA-4CB7-8862-277861271CBF}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\ooshpizin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EF94675-07BA-4CB7-8862-277861271CBF}|ConsoleApp1\\ConsoleApp1.csproj|m:\\c#\\tr6\\consoleapp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EF94675-07BA-4CB7-8862-277861271CBF}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EF94675-07BA-4CB7-8862-277861271CBF}|ConsoleApp1\\ConsoleApp1.csproj|m:\\c#\\tr6\\consoleapp1\\consoleapp1\\lithg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EF94675-07BA-4CB7-8862-277861271CBF}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\lithg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EF94675-07BA-4CB7-8862-277861271CBF}|ConsoleApp1\\ConsoleApp1.csproj|m:\\c#\\tr6\\consoleapp1\\consoleapp1\\paper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EF94675-07BA-4CB7-8862-277861271CBF}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\paper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EF94675-07BA-4CB7-8862-277861271CBF}|ConsoleApp1\\ConsoleApp1.csproj|m:\\c#\\tr6\\consoleapp1\\consoleapp1\\suckadecoretor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EF94675-07BA-4CB7-8862-277861271CBF}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\suckadecoretor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "paper.cs",
+              "DocumentMoniker": "M:\\c#\\tr6\\ConsoleApp1\\ConsoleApp1\\paper.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\paper.cs",
+              "ToolTip": "M:\\c#\\tr6\\ConsoleApp1\\ConsoleApp1\\paper.cs",
+              "RelativeToolTip": "ConsoleApp1\\paper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T15:06:35.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "M:\\c#\\tr6\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "M:\\c#\\tr6\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T14:59:46.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ooshpizin.cs",
+              "DocumentMoniker": "M:\\c#\\tr6\\ConsoleApp1\\ConsoleApp1\\ooshpizin.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\ooshpizin.cs",
+              "ToolTip": "M:\\c#\\tr6\\ConsoleApp1\\ConsoleApp1\\ooshpizin.cs",
+              "RelativeToolTip": "ConsoleApp1\\ooshpizin.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T15:13:22.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Isucka.cs",
+              "DocumentMoniker": "M:\\c#\\tr6\\ConsoleApp1\\ConsoleApp1\\Isucka.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Isucka.cs",
+              "ToolTip": "M:\\c#\\tr6\\ConsoleApp1\\ConsoleApp1\\Isucka.cs",
+              "RelativeToolTip": "ConsoleApp1\\Isucka.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T15:03:55.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "sucka.cs",
+              "DocumentMoniker": "M:\\c#\\tr6\\ConsoleApp1\\ConsoleApp1\\sucka.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\sucka.cs",
+              "ToolTip": "M:\\c#\\tr6\\ConsoleApp1\\ConsoleApp1\\sucka.cs",
+              "RelativeToolTip": "ConsoleApp1\\sucka.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T15:04:47.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "lithg.cs",
+              "DocumentMoniker": "M:\\c#\\tr6\\ConsoleApp1\\ConsoleApp1\\lithg.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\lithg.cs",
+              "ToolTip": "M:\\c#\\tr6\\ConsoleApp1\\ConsoleApp1\\lithg.cs",
+              "RelativeToolTip": "ConsoleApp1\\lithg.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T15:12:59.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "suckaDecoretor.cs",
+              "DocumentMoniker": "M:\\c#\\tr6\\ConsoleApp1\\ConsoleApp1\\suckaDecoretor.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\suckaDecoretor.cs",
+              "ToolTip": "M:\\c#\\tr6\\ConsoleApp1\\ConsoleApp1\\suckaDecoretor.cs",
+              "RelativeToolTip": "ConsoleApp1\\suckaDecoretor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T15:07:46.203Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

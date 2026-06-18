@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <title>Team Tasks</title>
+</head>
+<body>
+    <h1>ניהול משימות צוות</h1>
+    <nav>
+        {% if user.is_authenticated %}
+            <a href="{% url 'task_list' %}">רשימת משימות</a>
+            <a href="{% url 'create_task' %}">צור משימה חדשה</a>
+            <a href="{% url 'logout' %}">התנתק</a>
+        {% else %}
+            <a href="{% url 'login' %}">התחבר</a>
+            <a href="{% url 'register' %}">הרשם</a>
+        {% endif %}
+    </nav>
+    <hr>
+
+    {% block content %}
+    <!-- התוכן של הדפים האחרים ייכנס כאן -->
+    {% endblock %}
+</body>
+</html>

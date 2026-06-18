@@ -1,0 +1,5 @@
+[http]
+	sslCAInfo = C:\\ProgramData\\NetFree\\CA\\netfree-ca-bundle-curl.crt
+	sslbackend = openssl
+[safe]
+	directory = *
